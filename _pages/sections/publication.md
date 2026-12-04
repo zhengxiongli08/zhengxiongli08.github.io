@@ -1,6 +1,6 @@
 # 📝 Publications 
-- *CREDIT: Cost-guided Reduction-reuse with Efficient DSMEM Inter-CTA Tiling* [**Best Paper Honorable Mention**]  
-  [Preprint](https://arxiv.org/abs/2609.01864){: .btn .btn--small }
+- [*CREDIT: Cost-guided Reduction-reuse with Efficient DSMEM Inter-CTA Tiling*](https://doi.org/10.1109/HPEC72120.2026.11802160) [**Best Paper Honorable Mention**]  
+  [DOI](https://doi.org/10.1109/HPEC72120.2026.11802160){: .btn .btn--small }
   [PDF](/files/HPEC26_CREDIT_Paper.pdf){: .btn .btn--small }
   [Slides](/files/HPEC26_CREDIT_Slides.pdf){: .btn .btn--small }
   [Code](https://github.com/zhengxiongli08/CREDIT){: .btn .btn--small }  
